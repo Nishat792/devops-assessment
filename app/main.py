@@ -1,18 +1,13 @@
 
-import os
-import time
 import logging
+import os
 import sys
-from pythonjsonlogger.json import JsonFormatter
+import time
+
 from fastapi import FastAPI, Request
 from fastapi.responses import Response
-
-from prometheus_client import (
-    Counter,
-    Histogram,
-    generate_latest,
-    CONTENT_TYPE_LATEST
-)
+from prometheus_client import CONTENT_TYPE_LATEST, Counter, Histogram, generate_latest
+from pythonjsonlogger.json import JsonFormatter
 
 # ==================================
 # 1. Environment Configuration
